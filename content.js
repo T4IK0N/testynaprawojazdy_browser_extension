@@ -42,6 +42,16 @@ function findButtonByText(text) {
     return null;
 }
 
+function findAnswerButton(letter) {
+    const buttons = document.querySelectorAll('.examAnswerButton.specialisticAnswer');
+    for (let btn of buttons) {
+        if (btn.textContent.trim().toUpperCase() === letter) {
+            return btn;
+        }
+    }
+    return null;
+}
+
 // Funkcja do automatycznego kliknięcia "Pokaż film" po zmianie pytania
 function autoClickShowVideo() {
     setTimeout(() => {
@@ -120,6 +130,24 @@ function handleKeydown(event) {
             event.preventDefault();
             const videoBtn = findButtonByText('POKAŻ FILM');
             simulateClick(videoBtn);
+            break;
+
+        case '1':
+        case 'A':
+            event.preventDefault();
+            simulateClick(findAnswerButton('A'));
+            break;
+
+        case 'B':
+        case '2':
+            event.preventDefault();
+            simulateClick(findAnswerButton('B'));
+            break;
+
+        case 'C':
+        case '3':
+            event.preventDefault();
+            simulateClick(findAnswerButton('C'));
             break;
     }
 }

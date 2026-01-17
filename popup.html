@@ -7,66 +7,82 @@
             width: 300px;
             padding: 20px;
             font-family: Arial, sans-serif;
-            background-color: #f5f5f5;
+            background-color: #121212;
+            color: #e0e0e0;
         }
         .container {
             text-align: center;
         }
         .title {
-            color: #4285f4;
+            color: #90caf9;
             font-size: 18px;
             font-weight: bold;
-            margin-bottom: 20px;
+            margin-bottom: 10px;
+        }
+        .status {
+            color: #66bb6a;
+            font-weight: bold;
+            margin-bottom: 15px;
         }
         .shortcuts {
-            background: white;
+            background: #1e1e1e;
             border-radius: 8px;
             padding: 15px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            box-shadow: 0 2px 6px rgba(0,0,0,0.5);
         }
         .shortcut-item {
             display: flex;
             justify-content: space-between;
             align-items: center;
             padding: 8px 0;
-            border-bottom: 1px solid #eee;
+            border-bottom: 1px solid #333;
         }
         .shortcut-item:last-child {
             border-bottom: none;
         }
         .key {
-            background-color: #e8e8e8;
+            background-color: #2c2c2c;
             padding: 4px 8px;
             border-radius: 4px;
             font-family: monospace;
             font-weight: bold;
-            color: #333;
+            color: #fff;
+            min-width: 32px;
+            text-align: center;
         }
         .action {
-            color: #555;
+            color: #bbb;
             font-size: 14px;
         }
         .note {
             margin-top: 15px;
             font-size: 12px;
-            color: #666;
+            color: #aaa;
             text-align: left;
             padding: 10px;
-            background-color: #e8f4ff;
+            background-color: #1e1e1e;
             border-radius: 4px;
-        }
-        .status {
-            color: #0f9d58;
-            font-weight: bold;
-            margin-bottom: 15px;
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <div class="title">Testy Krótkie Skróty</div>
+        <div class="title">Testy – Skróty</div>
         <div class="status">✓ Aktywne</div>
+
         <div class="shortcuts">
+            <div class="shortcut-item">
+                <span class="key">A</span>
+                <span class="action">Odpowiedź A</span>
+            </div>
+            <div class="shortcut-item">
+                <span class="key">B</span>
+                <span class="action">Odpowiedź B</span>
+            </div>
+            <div class="shortcut-item">
+                <span class="key">C</span>
+                <span class="action">Odpowiedź C</span>
+            </div>
             <div class="shortcut-item">
                 <span class="key">T</span>
                 <span class="action">Tak</span>
@@ -92,8 +108,9 @@
                 <span class="action">Pokaż film/video</span>
             </div>
         </div>
+
         <div class="note">
-            <strong>Uwaga:</strong> Video uruchamia się automatycznie po 1 sekundzie od zmiany pytania (przy użyciu strzałek lub myszki).
+            <strong>Uwaga:</strong> Video uruchamia się automatycznie po 1 sekundzie od zmiany pytania.
         </div>
     </div>
 </body>

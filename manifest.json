@@ -1,12 +1,11 @@
 {
   "manifest_version": 3,
-  "name": "Testy Krótkie Skróty",
+  "name": "Skróty testynaprawojazdy.eu",
   "version": "1.0",
-  "description": "Skróty klawiaturowe do testów: T-Tak, N-Nie, Spacja-Sprawdź, strzałki-nawigacja",
   "permissions": ["activeTab"],
   "content_scripts": [
     {
-      "matches": ["*://*/*"],
+      "matches": ["https://www.testynaprawojazdy.eu/*"],
       "js": ["content.js"],
       "run_at": "document_idle"
     }
@@ -18,6 +17,6 @@
   },
   "action": {
     "default_popup": "popup.html",
-    "default_title": "Testy Krótkie Skróty"
+    "default_title": "Skróty testynaprawojazdy.eu"
   }
 }
